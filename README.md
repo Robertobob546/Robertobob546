@@ -38,4 +38,4 @@ Projeto em Java aplicando herança, abstração, encapsulamento e polimorfismo.
 
 ## Contato
 
-- LinkedIn: seu-link-aqui
+- LinkedIn: https://www.linkedin.com/in/roberto-barroso-718063429/
