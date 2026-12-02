@@ -1,41 +1,63 @@
 # Olá, eu sou Roberto 👋
 
-🎓 Estudante de Bacharelado em Ciências de Computação na Universidade de São Paulo (USP).
+🎓 Estudante de Bacharelado em Ciências de Computação no ICMC-USP, com grande interesse em dados e desenvolvimento de software.
 
-💻 Tenho interesse em desenvolvimento de software, algoritmos, estruturas de dados e resolução de problemas.
+Busco aplicar meus conhecimentos em computação, matemática e estatística na solução de problemas reais, desenvolvendo soluções para processamento de dados, automação de processos e integração entre sistemas.
 
 ## Tecnologias
 
-- C
-- Java
-- Python
-- Haskell
-- Git e GitHub
+- **Linguagens:** Python, SQL, C, Java e Haskell
+- **Bancos de dados:** SQL Server
+- **Ferramentas:** pytest, Git e GitHub
 
 ## Conhecimentos
 
-- Algoritmos e Estruturas de Dados
-- Programação Orientada a Objetos
-- Grafos
-- Organização de Arquivos
-- Arquivos Binários
-- Árvores e Árvore-B
-- Programação Funcional
+- Modelagem de bancos de dados relacionais
+- Manipulação de dados e integração Python-SQL
+- Algoritmos e estruturas de dados
+- Organização e indexação de arquivos
+- Programação orientada a objetos
+- Estatística, probabilidade e álgebra linear
 
 ## Projetos em destaque
 
-### 🗂️ Organização de Arquivos com Árvore-B
-Sistema desenvolvido em C para manipulação de arquivos binários, registros de tamanho fixo e indexação utilizando Árvore-B.
+### 📧 [Sistema de Gerenciamento de E-mails](https://github.com/Robertobob546/Sistema-de-Gerenciamento-de-E-mails)
 
-### 🏥 Sistema de Pronto-Socorro
-Sistema em C utilizando árvore binária de busca, filas circulares, fila de prioridade, pilhas e persistência de dados.
+**Python | SQL Server | pytest**
 
-### 🔗 Representações de Grafos
-Implementação em Java de grafos utilizando lista de adjacência, matriz de adjacência e matriz ponderada.
+Sistema de gerenciamento de mensagens com integração ao banco de dados relacional, modelagem de dados, operações CRUD e 24 testes automatizados.
 
-### ☕ POO e Polimorfismo
-Projeto em Java aplicando herança, abstração, encapsulamento e polimorfismo.
+Próxima etapa planejada: desenvolvimento de uma API REST com FastAPI.
+
+### 🗂️ [Organização de Arquivos com Árvore B](https://github.com/Robertobob546/organizacao-arquivos-arvore-b)
+
+**C**
+
+Sistema de armazenamento e consulta de registros em arquivos binários, com importação de dados CSV e indexação por árvore B.
+
+### ☕ [Gerenciamento de Contatos e Estoque](https://github.com/Robertobob546/Gerenciamento-de-Contatos-e-Estoque)
+
+**Java**
+
+Módulos de gerenciamento de contatos e controle de estoque, aplicando conceitos de programação orientada a objetos.
+
+### 🏥 [Sistema de Pronto-Socorro](https://github.com/Robertobob546/pronto-socorro-estruturas-de-dados)
+
+**C**
+
+Sistema de gerenciamento de pacientes utilizando estruturas de dados, filas de prioridade e persistência de informações.
+
+### 🔗 [Representações de Grafos](https://github.com/Robertobob546/grafos-java)
+
+**Java**
+
+Implementação de grafos utilizando listas e matrizes de adjacência, incluindo representação ponderada.
+
+## Cursos e Certificações
+
+- Git Fundamentals — DataCamp (2026)
+- Advanced Git — DataCamp (2026)
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/roberto-barroso-718063429/
+[LinkedIn](https://www.linkedin.com/in/roberto-barroso-718063429/)
